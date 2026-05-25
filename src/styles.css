@@ -1,0 +1,313 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial,sans-serif;
+  background:#ffd7e7;
+  overflow-x:hidden;
+}
+
+/* floating hearts */
+body::before{
+  content:"💖 💕 💗 💞";
+  position:fixed;
+  font-size:40px;
+  opacity:.15;
+  inset:0;
+  pointer-events:none;
+}
+
+section{
+  min-height:100vh;
+  padding:60px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+}
+
+/* PASSWORD */
+
+.password-screen{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.password-box{
+  background:white;
+  width:340px;
+  border-radius:30px;
+  padding:40px;
+  box-shadow:0 10px 40px rgba(0,0,0,.1);
+}
+
+.nailong-password{
+  width:120px;
+}
+
+input{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:20px;
+  margin-top:20px;
+  background:#ffeef5;
+}
+
+button{
+  margin-top:20px;
+  border:none;
+  border-radius:999px;
+  background:#ff7aac;
+  color:white;
+  padding:15px 25px;
+  cursor:pointer;
+}
+
+/* OPENING */
+
+.opening-card{
+  background:white;
+  padding:40px;
+  border-radius:30px;
+  max-width:600px;
+}
+
+/* TIMELINE */
+
+.timeline-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+  width:100%;
+  max-width:1200px;
+  margin-top:40px;
+}
+
+.polaroid{
+  background:white;
+  padding:15px;
+  border-radius:20px;
+  transform:rotate(-2deg);
+  box-shadow:0 10px 20px rgba(0,0,0,.1);
+}
+
+.polaroid:nth-child(even){
+  transform:rotate(3deg);
+}
+
+.polaroid img{
+  width:100%;
+  border-radius:15px;
+}
+
+/* GALLERY */
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  width:100%;
+  max-width:1100px;
+  margin-top:40px;
+}
+
+.gallery-polaroid{
+  background:white;
+  padding:12px;
+  border-radius:20px;
+  transform:rotate(-4deg);
+}
+
+.gallery-polaroid:nth-child(even){
+  transform:rotate(4deg);
+}
+
+.gallery-polaroid img{
+  width:100%;
+  border-radius:15px;
+}
+
+/* LETTER */
+
+.letter-card{
+  background:white;
+  padding:40px;
+  border-radius:30px;
+  max-width:700px;
+  position:relative;
+}
+
+.mini-nailong{
+  width:90px;
+}
+
+/* ENDING */
+
+.ending-nailong{
+  width:180px;
+}
+
+/* DREAMY BACKGROUND */
+
+body {
+  background:
+    linear-gradient(
+      180deg,
+      #ffd7e7,
+      #ffe6f0
+    );
+}
+
+/* MUSIC BUTTON */
+
+.music-button{
+  position:fixed;
+  top:20px;
+  right:20px;
+  z-index:999;
+  border:none;
+  border-radius:999px;
+  padding:14px 20px;
+  background:white;
+  box-shadow:0 4px 20px rgba(0,0,0,.12);
+}
+
+/* FLOATING HEARTS */
+
+.floating-hearts{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.12;
+  font-size:35px;
+  animation:floatHearts 20s linear infinite;
+  z-index:0;
+}
+
+@keyframes floatHearts{
+  from{
+    transform:translateY(100vh);
+  }
+  to{
+    transform:translateY(-100vh);
+  }
+}
+
+/* FLOATING NAILONG */
+
+.floating-nailong{
+  position:fixed;
+  width:90px;
+  bottom:20px;
+  left:20px;
+  animation:floatNailong 4s ease-in-out infinite;
+  z-index:99;
+}
+
+@keyframes floatNailong{
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-20px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+}
+
+/* CINEMATIC OPENING */
+
+.cinematic{
+  backdrop-filter: blur(10px);
+  box-shadow:
+  0 12px 40px rgba(255,119,170,.2);
+}
+
+.opening-text{
+  margin-top:16px;
+  line-height:1.8;
+  color:#666;
+}
+
+/* LETTER WOW */
+
+.paper-style{
+  position:relative;
+  background:
+    repeating-linear-gradient(
+      white,
+      white 30px,
+      #ffe6ef 31px
+    );
+  border:3px dashed #ffb6cc;
+}
+
+.paper-style::before{
+  content:"🩹";
+  position:absolute;
+  top:-15px;
+  left:30px;
+  font-size:30px;
+}
+
+.typing-text{
+  white-space:pre-line;
+  line-height:2;
+  text-align:left;
+  margin-top:20px;
+}
+
+/* POLAROID HOVER */
+
+.polaroid,
+.gallery-polaroid{
+  transition:.35s;
+}
+
+.polaroid:hover,
+.gallery-polaroid:hover{
+  transform:
+  scale(1.05)
+  rotate(0deg);
+}
+
+/* ENDING */
+
+.ending{
+  position:relative;
+}
+
+.ending button{
+  margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .opening-card,
+  .letter-card{
+    padding:25px;
+  }
+
+  .floating-nailong{
+    width:65px;
+  }
+
+  .music-button{
+    font-size:12px;
+    padding:12px 14px;
+  }
+}
